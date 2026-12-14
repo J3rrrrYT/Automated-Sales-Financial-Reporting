@@ -1,0 +1,16 @@
+AUTOMATED FINANCIAL REPORTING
+Generated: 2026-12-14T19:01:02.368813
+Reports generated: 12
+
+executive_kpis.csv: 1 records
+monthly_performance.csv: 12 records
+budget_variance.csv: 48 records
+regional_performance.csv: 4 records
+category_performance.csv: 5 records
+channel_performance.csv: 4 records
+sales_rep_performance.csv: 40 records
+discount_analysis.csv: 5 records
+quarterly_performance.csv: 4 records
+product_performance.csv: 50 records
+annual_budget_summary.csv: 1 records
+dashboard_data.csv: 20,000 records

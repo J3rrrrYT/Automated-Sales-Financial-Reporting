@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Product 01,Electronics,32151.63,14709.47
+P002,Product 02,Home Appliances,14113.95,7296.39
+P003,Product 03,Office Supplies,36955.33,24132.19
+P004,Product 04,Furniture,44662.89,21263.18
+P005,Product 05,Accessories,21385.13,9814.47
+P006,Product 06,Electronics,11322.58,6811.74
+P007,Product 07,Home Appliances,1813.53,924.27
+P008,Product 08,Office Supplies,32669.28,20042.03
+P009,Product 09,Furniture,11411.81,7152.69
+P010,Product 10,Accessories,40566.81,18334.15
+P011,Product 11,Electronics,40388.05,26633.57
+P012,Product 12,Home Appliances,17342.4,8613.0
+P013,Product 13,Office Supplies,47882.05,26381.97
+P014,Product 14,Furniture,5090.92,2438.63
+P015,Product 15,Accessories,42450.97,26791.56
+P016,Product 16,Electronics,40452.85,27059.7
+P017,Product 17,Home Appliances,27043.29,20064.36
+P018,Product 18,Office Supplies,19237.45,11842.81
+P019,Product 19,Furniture,41555.53,26410.86
+P020,Product 20,Accessories,43154.49,26894.12
+P021,Product 21,Electronics,35376.31,16405.67
+P022,Product 22,Home Appliances,11780.96,6324.21
+P023,Product 23,Office Supplies,4449.7,2313.12
+P024,Product 24,Furniture,5499.57,2933.43
+P025,Product 25,Accessories,31966.38,17883.58
+P026,Product 26,Electronics,18823.96,9653.91
+P027,Product 27,Home Appliances,13715.4,10025.91
+P028,Product 28,Office Supplies,32577.75,20613.22
+P029,Product 29,Furniture,8971.36,5999.49
+P030,Product 30,Accessories,8588.42,4842.47
+P031,Product 31,Electronics,49481.41,31767.06
+P032,Product 32,Home Appliances,28069.01,18395.99
+P033,Product 33,Office Supplies,42221.17,28828.61
+P034,Product 34,Furniture,11837.88,5441.05
+P035,Product 35,Accessories,16114.93,8546.11
+P036,Product 36,Electronics,10943.65,8020.3
+P037,Product 37,Home Appliances,43880.2,23888.53
+P038,Product 38,Office Supplies,32944.21,18735.03
+P039,Product 39,Furniture,45770.11,26897.06
+P040,Product 40,Accessories,13611.57,7132.3
+P041,Product 41,Electronics,28287.72,14959.18
+P042,Product 42,Home Appliances,29437.01,21175.42
+P043,Product 43,Office Supplies,20270.33,10455.36
+P044,Product 44,Furniture,49878.11,30069.41
+P045,Product 45,Accessories,5000.02,2320.68
+P046,Product 46,Electronics,5927.63,3783.21
+P047,Product 47,Home Appliances,39707.93,22897.5
+P048,Product 48,Office Supplies,3644.62,2057.34
+P049,Product 49,Furniture,49808.01,30319.84
+P050,Product 50,Accessories,48568.38,34397.77
